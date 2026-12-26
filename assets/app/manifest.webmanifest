@@ -1,0 +1,38 @@
+{
+  "name": "FilSim: a Filipino life",
+  "short_name": "FilSim",
+  "description": "A 3D Filipino life simulator. You are born at random, then live that life one stage at a time.",
+  "start_url": "../../",
+  "scope": "../../",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#0b0f11",
+  "theme_color": "#0b0f11",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
