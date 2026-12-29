@@ -1,0 +1,1 @@
+var e=null,t=()=>{try{return JSON.parse(document.getElementById(`files`)?.textContent||`{}`)}catch{return{}}};function n(n){return e??=t(),n.slice(n.indexOf(`assets/`)+7)in e||!Object.keys(e).length}function r(n){e??=t();let r=e[n.slice(n.indexOf(`assets/`)+7)];return r?`${n}?v=${r}`:n}export{n,r as t};

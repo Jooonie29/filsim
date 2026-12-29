@@ -4,4 +4,4 @@ A 3D Filipino life simulator. You are born at random, then live that life one st
 
 These are the finished files of the game, made by a program.
 
-Textures and skies: Poly Haven (CC0). Letters: Saira (SIL Open Font License, `Saira-OFL.txt`). The picture is drawn with three.js.
+Textures and skies: Poly Haven (CC0). Letters: Saira (SIL Open Font License, `Saira-OFL.txt`). People and their movement: Microsoft Rocketbox (MIT, `Rocketbox-MIT.txt`), changed for this game. The picture is drawn with three.js.
