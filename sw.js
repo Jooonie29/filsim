@@ -1,9 +1,9 @@
 /* Keeps what was played, so that the game opens again quickly, and also without internet or while the host sleeps. Nothing about the player is kept here: only the page and its files. src/offline.ts starts it.
-   The page is asked for first and the kept one is the second choice. Files whose address changes with their content are taken from here when they are here. Everything else (rooms with friends, voices, saves) goes past it. */
+   The page is asked for first and the kept one is the second choice. Files whose address changes with their content are taken from here when they are here. Everything else goes past it. */
 const PAGE = 'filsim-page', FILES = 'filsim-files', WAIT = 6000;
 /** The folder the game is served from: / on its own server, /filsim/ or the like on a page of GitHub. */
 const HOME = new URL('./', self.location.href).pathname;
-const forGood = u => u.pathname.startsWith(HOME + 'assets/') && (/^\?v=[\w-]{8}$/.test(u.search) || /-[\w-]{8}\.(js|css|woff2)$/.test(u.pathname));
+const forGood = u => u.pathname.startsWith(HOME + 'assets/') && (/^\?v=[\w-]{8}$/.test(u.search) || /-[\w-]{8}\.(js|css|woff2|wasm)$/.test(u.pathname));
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 
